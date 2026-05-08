@@ -1,0 +1,2 @@
+The program keeps asking the user to enter a number until they type 0.
+When 0 is entered, the loop stops and “Done” is printed.
